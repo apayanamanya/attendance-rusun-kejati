@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Presensi Pekerja & Kios QR Biometrik",
+  "description": "Sistem absensi mandiri pekerja dengan pemindaian QR, validasi biometrik wajah, cetak ID card & stiker helm, deteksi anomali kecurangan, mode offline auto-sync, serta laporan ekspor PDF dan Excel.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
